@@ -2,7 +2,7 @@
 
 CareerOps Lite is a curated sharing package: the simple job-search-manager dashboard plus a focused edition of the locally upgraded CareerOps workflow.
 
-The selected CareerOps renderer components (`build-cv-html.mjs`, `cv-sections-core.mjs`, `generate-pdf.mjs`, `theme-style.mjs`) derive from Career-Ops by Santiago Fernández de Valderrama. Its original MIT license is preserved at `career-ops/LICENSE`. The HTML template is the locally customized monochrome variant; proprietary font files are omitted. The workflow documents are rewritten for a new recipient rather than copied from a personal profile.
+The selected CareerOps renderer components (`build-cv-html.mjs`, `cv-sections-core.mjs`, `generate-pdf.mjs`, `theme-style.mjs`) derive from [Career-Ops](https://github.com/career-ops-hq/career-ops) by Santiago Fernández de Valderrama and its contributors. Its original MIT license is preserved at `career-ops/LICENSE`. The HTML template is the locally customized monochrome variant; proprietary font files are omitted. The workflow documents are rewritten for a new recipient rather than copied from a personal profile.
 
 This package is not an official upstream release and does not include the full Career-Ops platform or its update mechanism. No claim is made that the recipient authored the upstream software.
 
