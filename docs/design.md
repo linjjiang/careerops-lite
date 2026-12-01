@@ -10,4 +10,4 @@ One Node server and a JSON file are sufficient. The assistant performs research 
 
 Keep current selection semantics, atomic/version-checked saves, draft-versus-submission distinction, six workflow triggers, company research, sourced eight-column evaluation, minimal approved tailoring, source preservation and precise handoffs.
 
-Validation: exercise a fresh empty installation, add/deduplicate/evaluate/select/reorder/save/restart, confirmation and stale-write boundaries, report containment, local-origin protections, backup download, and a clean-file/privacy audit. Smoke-test the dashboard in a browser and optional renderer where available. Do not alter the owner's live data or publish externally.
+Validation: exercise a fresh empty installation, add/deduplicate/evaluate/select/reorder/save/restart, confirmation and stale-write boundaries, report containment, local-origin protections, backup download, and a clean-file/privacy audit. Smoke-test the dashboard in a browser and optional renderer where available. Keep the starter separate from personal data; publish only the reviewed clean files.

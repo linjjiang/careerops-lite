@@ -49,7 +49,7 @@ For resume PDFs, settings and backup instructions, see the [setup guide](docs/se
 
 [Career-Ops](https://github.com/career-ops-hq/career-ops) is a broader toolkit with job-board scanning, scoring, application help and interview preparation.
 
-Lite keeps a smaller scope: a simple local dashboard, six everyday workflows and an optional resume PDF renderer. It adds a user-controlled queue, research before resume edits, and saved next steps. It does not bundle the full upstream toolkit, scanner or update system.
+Lite keeps a smaller scope: a simple local dashboard, six everyday workflows and an optional resume PDF renderer. Its workflow emphasizes a user-controlled queue, research before resume edits, and saved next steps. It does not bundle the full upstream toolkit, scanner or update system.
 
 ## Acknowledgments
 
