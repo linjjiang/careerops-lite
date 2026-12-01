@@ -55,4 +55,6 @@ Lite keeps a smaller scope: a simple local dashboard, six everyday workflows and
 
 Thank you to **Santiago Fernández de Valderrama and the Career-Ops contributors** for the original project. Lite adapts selected resume-rendering components and a template, and pairs them with a custom dashboard and rewritten workflow guides. This is an independent adaptation, not an official Career-Ops release.
 
-The original [MIT license](career-ops/LICENSE) is included for the upstream components. See [NOTICE.md](NOTICE.md) for attribution and license boundaries.
+## License
+
+Original Lite additions use [Apache 2.0](LICENSE). The adapted Career-Ops components retain their [MIT license](career-ops/LICENSE). Keep the applicable licenses and attribution when sharing; mark your changes to Apache-licensed files. See [NOTICE](NOTICE) for scope and [NOTICE.md](NOTICE.md) for what Lite changed.

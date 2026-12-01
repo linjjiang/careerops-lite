@@ -1,0 +1,24 @@
+CareerOps Lite
+Copyright 2026 Linjing Jiang
+
+Original CareerOps Lite dashboard, workflow guides, integration code and
+other original additions are licensed under Apache License 2.0.
+
+This distribution includes components derived from Career-Ops:
+https://github.com/career-ops-hq/career-ops
+Copyright (c) 2026 Santiago Fernández de Valderrama
+
+The following files, including their Lite adaptations, remain under the
+MIT license preserved in career-ops/LICENSE:
+  career-ops/build-cv-html.mjs
+  career-ops/cv-sections-core.mjs
+  career-ops/generate-pdf.mjs
+  career-ops/theme-style.mjs
+  career-ops/templates/cv-template.html
+
+All other original files in this distribution are covered by the root
+Apache-2.0 LICENSE unless explicitly marked otherwise. Separately installed
+dependencies retain their own licenses.
+
+CareerOps Lite is an independent adaptation, not an official Career-Ops
+release. See NOTICE.md for the changes made in this distribution.

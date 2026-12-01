@@ -18,4 +18,6 @@ These describe this adaptation, not features claimed to be absent from Career-Op
 
 This package is not an official upstream release and does not include the full Career-Ops platform or its update mechanism. No claim is made that the recipient authored the upstream software.
 
-The upstream MIT license applies to its covered components. This package does not assign a new open-source license to all custom dashboard/workflow additions. Sharing this starter with colleagues is its intended use; a public open-source release should have an explicit license decision from the owner.
+Copyright 2026 Linjing Jiang. Original CareerOps Lite additions are licensed under [Apache License 2.0](LICENSE). The five adapted upstream files listed in [NOTICE](NOTICE), including the resume template, remain under the preserved [Career-Ops MIT license](career-ops/LICENSE). Separately installed dependencies retain their own licenses.
+
+When redistributing the Apache-licensed work, include its license and applicable attribution notices, and mark files you modify with prominent change notices, as required by Apache 2.0 section 4. Preserve the MIT copyright and permission notice when redistributing the MIT components. These requirements preserve attribution without implying endorsement by either project.

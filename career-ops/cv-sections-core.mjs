@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: MIT
+// Derived from Career-Ops; distributed as part of the CareerOps Lite adaptation.
+// See ../NOTICE.md for changes and LICENSE for the original copyright/license.
 // Shared optional-section stripping for the CV builders (build-cv-html.mjs,
 // build-cv-latex.mjs).
 //

@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+// SPDX-License-Identifier: MIT
+// Derived from Career-Ops; distributed as part of the CareerOps Lite adaptation.
+// See ../NOTICE.md for changes and LICENSE for the original copyright/license.
 
 /**
  * generate-pdf.mjs — HTML → PDF via Playwright
