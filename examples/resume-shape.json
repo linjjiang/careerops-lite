@@ -1,0 +1,54 @@
+{
+  "summary": "REPLACE_WITH_APPROVED_BACKGROUND. REPLACE_WITH_SUPPORTED_CONTRIBUTION. REPLACE_WITH_BROAD_ROLE_AND_DOMAIN_GOAL.",
+  "competencies": [
+    "REPLACE_WITH_VERIFIED_COMPETENCY"
+  ],
+  "experience": [
+    {
+      "company": "REPLACE_WITH_EMPLOYER",
+      "role": "REPLACE_WITH_ROLE",
+      "bullets": [
+        "REPLACE_WITH_APPROVED_EVIDENCE"
+      ],
+      "dates": "REPLACE_WITH_YEARS"
+    }
+  ],
+  "projects": [
+    {
+      "name": "REPLACE_WITH_PROJECT",
+      "badge": "REPLACE_WITH_SUPPORTED_OUTCOME",
+      "description": "REPLACE_WITH_APPROVED_PROBLEM_ACTION_IMPACT",
+      "tech": ""
+    }
+  ],
+  "education": [
+    {
+      "title": "REPLACE_WITH_DEGREE_AND_MAJOR,",
+      "org": "REPLACE_WITH_INSTITUTION",
+      "year": "REPLACE_WITH_YEARS"
+    }
+  ],
+  "skills": [
+    {
+      "items": "REPLACE_WITH_VERIFIED_SKILLS",
+      "category": "REPLACE_WITH_GROUP"
+    }
+  ],
+  "awards": [],
+  "omitted_sections": [
+    "awards"
+  ],
+  "sections": {
+    "summary": "Summary",
+    "competencies": "Core Competencies",
+    "experience": "Experience",
+    "projects": "Projects",
+    "education": "Education",
+    "skills": "Skills",
+    "awards": "Awards and Activities"
+  },
+  "candidate": {
+    "name": "YOUR_NAME",
+    "email": "YOUR_EMAIL"
+  }
+}

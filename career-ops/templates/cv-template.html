@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{NAME}} — CV</title>
+
+<style>
+  
+
+  
+
+  
+  
+  
+  
+
+  :root {
+    
+    --font-family: "Calibri Local", Calibri, Carlito, "Liberation Sans", "Helvetica Neue", Arial, sans-serif;
+    --font-size: 11pt;
+    --page-margin: 0.45in;  
+    --accent-color: #000000;
+
+    --leading-body: 13.4pt;   
+    --leading-list: 14.4pt;   
+    
+    --bullet-marker: 12pt;    
+    --bullet-indent: 26pt;    
+    --section-gap: 7pt;       
+    --link-color: #000000;    
+    --meta-color: #444444;    
+    --rule-color: #808080;    
+    --badge-rule: #666666;    
+  }
+
+  @page { margin: var(--page-margin); }
+
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-variant-ligatures: none;
+    font-feature-settings: "liga" 0, "clig" 0, "dlig" 0;
+  }
+
+  html {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body {
+    font-family: var(--font-family);
+    font-size: var(--font-size);
+    line-height: var(--leading-body);
+    color: #000;
+    background: #fff;
+  }
+
+  .page {
+    width: 100%;
+    max-width: {{PAGE_WIDTH}};
+    margin: 0 auto;
+  }
+
+  
+
+  .header { text-align: center; }
+
+  .header h1 {
+    font-size: 19.9pt;
+    font-weight: 400;          
+    line-height: 23pt;
+  }
+
+  .contact-row {
+    font-size: 11pt;
+    font-style: italic;
+    line-height: 12.7pt;
+    margin-bottom: 1pt;
+  }
+
+  
+  .contact-row a {
+    color: var(--link-color);
+    text-decoration: underline;
+  }
+
+  .contact-row .separator {
+    font-style: normal;
+    padding: 0 2pt;
+  }
+
+  
+  .cv-photo { display: none; }
+
+  
+
+  .section { margin-bottom: var(--section-gap); }
+  .section:last-child { margin-bottom: 0; }
+
+  .section-title {
+    font-size: 13.9pt;
+    font-weight: 700;
+    line-height: 16.1pt;
+    border-bottom: 0.75pt solid #000;
+    padding-bottom: 1pt;
+    margin-bottom: 3.5pt;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  
+
+  ul { list-style: none; }
+
+  li {
+    position: relative;
+    display: block;
+    padding-left: var(--bullet-indent);
+    line-height: var(--leading-list);
+    text-align: justify;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  li::before {
+    content: "\2022";
+    position: absolute;
+    left: var(--bullet-marker);
+    top: 0;
+  }
+
+  
+
+  .summary-text { text-align: justify; }
+  .summary-text:empty { display: none; }
+
+  
+  .summary-line {
+    position: relative;
+    display: block;
+    padding-left: var(--bullet-indent);
+    line-height: var(--leading-list);
+    text-align: justify;
+  }
+
+  .summary-line::before {
+    content: "\2022";
+    position: absolute;
+    left: var(--bullet-marker);
+    top: 0;
+  }
+
+  
+
+  .competencies-grid { display: block; }
+
+  
+  .competency-tag { display: inline; white-space: nowrap; }
+
+  
+  .competency-tag:not(:last-child)::after {
+    content: " ·";
+    color: var(--rule-color);
+  }
+
+  
+
+  .edu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 10pt;
+  }
+
+  
+  .job-header {
+    display: flex;
+    align-items: baseline;
+    gap: 0;
+  }
+
+  .job-header .job-period { margin-left: auto; padding-left: 10pt; }
+
+  .edu-year,
+  .job-period,
+  .award-year,
+  .cert-year {
+    white-space: nowrap;
+    font-weight: 400;
+    font-style: normal;
+    font-variant-numeric: tabular-nums;
+  }
+
+  
+
+  .job { break-inside: avoid; page-break-inside: avoid; }
+  .job + .job { margin-top: 4.5pt; }
+  .job-company { font-weight: 700; }
+  .job-role { font-style: italic; }
+  .job-role:empty { display: none; }
+
+  .job-location {
+    font-size: 9.5pt;
+    font-style: italic;
+    color: var(--meta-color);
+    line-height: 11.5pt;
+  }
+
+  .entry-link {
+    font-weight: 400;
+    color: var(--link-color);
+    text-decoration: underline;
+  }
+
+  
+
+  .project { break-inside: avoid; page-break-inside: avoid; }
+  .project + .project { margin-top: 3.5pt; }
+
+  
+  .project-title {
+    font-weight: 700;
+    display: flex;
+    align-items: baseline;
+    gap: 0;
+  }
+
+  .project-title .entry-links {
+    display: inline-flex;
+    flex: 0 0 auto;
+    margin-left: auto;
+    padding-left: 10pt;
+    white-space: nowrap;
+  }
+
+  .project-title .entry-links .entry-link + .entry-link { margin-left: 6pt; }
+
+  .project-badge {
+    display: inline-block;
+    margin-left: 5pt;
+    padding: 0.5pt 3pt 1pt;
+    border: 0.5pt solid var(--badge-rule);
+    border-radius: 2pt;
+    font-size: 8.5pt;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 10.5pt;
+    white-space: nowrap;
+  }
+
+  
+  .project-badge::before { content: none; }
+
+  
+  .project-desc {
+    position: relative;
+    padding-left: var(--bullet-indent);
+    line-height: var(--leading-list);
+    text-align: justify;
+  }
+
+  .project-desc::before {
+    content: "\2022";
+    position: absolute;
+    left: var(--bullet-marker);
+    top: 0;
+  }
+
+  .project-tech {
+    font-size: 9.5pt;
+    font-style: italic;
+    color: var(--meta-color);
+    line-height: 11.5pt;
+  }
+
+  
+
+  .edu-item { break-inside: avoid; page-break-inside: avoid; }
+
+  
+  .edu-title { font-weight: 700; }
+  .edu-major { font-weight: 400; }
+  .edu-org { font-weight: 400; font-style: italic; }
+
+  .edu-desc {
+    font-size: 9.5pt;
+    color: var(--meta-color);
+    line-height: 11.5pt;
+    text-align: justify;
+  }
+
+  
+
+  .skills-grid { display: block; }
+  .skill-item { display: block; text-align: justify; }
+  .skill-category { font-weight: 700; }
+
+  
+
+  .award-table, .cert-table { display: block; }
+
+  
+  .award-item, .cert-item {
+    display: block;
+    line-height: var(--leading-list);
+    text-align: justify;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .award-title, .cert-title { font-weight: 700; }
+  .award-title:empty, .cert-title:empty { display: none; }
+  .award-org, .cert-org { font-style: normal; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  {{PHOTO}}
+  <div class="header">
+    <h1>{{NAME}}</h1>
+    <div class="contact-row"></div>
+  </div>
+
+  
+
+  
+  <!-- SUMMARY -->
+  <div class="section">
+    <div class="section-title">{{SECTION_SUMMARY}}</div>
+    <div class="summary-text">{{SUMMARY_TEXT}}</div>
+  </div>
+
+  
+  <!-- COMPETENCIES -->
+  <div class="section">
+    <div class="section-title">{{SECTION_COMPETENCIES}}</div>
+    <div class="competencies-grid">{{COMPETENCIES}}</div>
+  </div>
+
+  
+  <!-- EXPERIENCE -->
+  <div class="section">
+    <div class="section-title">{{SECTION_EXPERIENCE}}</div>
+    {{EXPERIENCE}}
+  </div>
+
+  
+  <!-- PROJECTS -->
+  <div class="section">
+    <div class="section-title">{{SECTION_PROJECTS}}</div>
+    {{PROJECTS}}
+  </div>
+
+  
+  <!-- EDUCATION -->
+  <div class="section">
+    <div class="section-title">{{SECTION_EDUCATION}}</div>
+    {{EDUCATION}}
+  </div>
+
+  
+  <!-- SKILLS -->
+  <div class="section">
+    <div class="section-title">{{SECTION_SKILLS}}</div>
+    {{SKILLS}}
+  </div>
+
+  
+  <!-- AWARDS -->
+  <div class="section">
+    <div class="section-title">{{SECTION_AWARDS}}</div>
+    <div class="award-table">{{AWARDS}}</div>
+  </div>
+
+  
+  <!-- CERTIFICATIONS -->
+  <div class="section">
+    <div class="section-title">{{SECTION_CERTIFICATIONS}}</div>
+    <div class="cert-table">{{CERTIFICATIONS}}</div>
+  </div>
+
+  
+  <!-- END -->
+  <!-- Load-bearing marker, not decoration. cv-sections-core.mjs strips an empty
+       optional section by matching from its marker to the NEXT all-caps comment
+       or, failing that, to the end of the document. Certifications is the last
+       optional section here, so without a marker after it an empty
+       certifications array silently truncates everything that follows —
+       </div></body></html> and the script below included. The stock
+       cv-template.html avoids this only because it happens to end on a
+       non-optional section. Do not remove this. -->
+
+</div>
+
+<!-- Four small DOM passes, all of which exist because build-cv-html.mjs
+     HTML-escapes every payload string and resolves section partials from the
+     SHARED templates/sections/ directory. Neither an <a> nor a nested <span>
+     can be delivered through the payload, and adding one via a partial would
+     silently reshape the stock cv-template.html too (see the design constraint
+     at the top of this file). These run inside headless Chromium before
+     generate-pdf.mjs captures the page, since page.goto() waits for 'load'.
+
+     Each pass degrades safely when JavaScript is unavailable: the role stays on
+     its own line, the degree line stays fully bold, and a URL stays visible as
+     plain text. Nothing is lost, only unstyled. -->
+<script>
+(function () {
+  var i, el;
+
+  // 1. Break the summary so each sentence starts at the beginning of a row.
+  //    payload.summary is a single escaped string, so the split has to happen
+  //    here. Splits on ". " followed by a capital — deliberately simple, and
+  //    harmless if it fails to match (the paragraph just stays as one block).
+  var summary = document.querySelector('.summary-text');
+  if (summary) {
+    var text = (summary.textContent || '').trim();
+    var parts = text.split(/(?<=\.)\s+(?=[A-Z])/);
+    if (parts.length > 1) {
+      summary.textContent = '';
+      for (i = 0; i < parts.length; i++) {
+        var line = document.createElement('div');
+        line.className = 'summary-line';
+        line.textContent = parts[i];
+        summary.appendChild(line);
+      }
+    }
+  }
+
+  // 2. Fold the job title onto the employer line: "Example Company, Engineer ...".
+  //    The builder emits .job-role as a sibling div after .job-header.
+  var jobs = document.querySelectorAll('.job');
+  for (i = 0; i < jobs.length; i++) {
+    var header = jobs[i].querySelector('.job-header');
+    var role = jobs[i].querySelector('.job-role');
+    var company = jobs[i].querySelector('.job-company');
+    if (!header || !role || !company) continue;
+    if (!(role.textContent || '').trim()) { role.parentNode.removeChild(role); continue; }
+    company.appendChild(document.createTextNode(','));
+    role.parentNode.removeChild(role);
+    // Before .job-period so the auto margin still pushes the date flush right.
+    header.insertBefore(role, jobs[i].querySelector('.job-period'));
+    role.style.paddingLeft = '4pt';
+  }
+
+  // 3. Bold the credential only: "Ph.D., Integrative Neuroscience (...)".
+  //    Split at the FIRST comma; everything after it is the major.
+  var titles = document.querySelectorAll('.edu-title');
+  for (i = 0; i < titles.length; i++) {
+    el = titles[i];
+    // Only the leading text node — never the trailing .edu-org span.
+    var first = el.firstChild;
+    if (!first || first.nodeType !== 3) continue;
+    var text = first.nodeValue;
+    var comma = text.indexOf(',');
+    if (comma === -1) continue;
+    var major = document.createElement('span');
+    major.className = 'edu-major';
+    major.textContent = text.slice(comma);
+    first.nodeValue = text.slice(0, comma);
+    el.insertBefore(major, first.nextSibling);
+  }
+
+  // 4. Promote an http(s) URL to a clickable [Link] beside the entry title.
+  //    Experience carries it in `location` (normally a place name); Projects
+  //    carry it in `tech` (the stack line, unused by this layout). Values that
+  //    are not URLs — "Remote", "PyTorch, SLURM" — are left exactly as they are.
+  function linkify(scope, slotSel, titleSel) {
+    var nodes = document.querySelectorAll(scope);
+    for (var j = 0; j < nodes.length; j++) {
+      var slots = nodes[j].querySelectorAll(slotSel);
+      var title = nodes[j].querySelector(titleSel);
+      if (!slots.length || !title) continue;
+      var linkGroup = document.createElement('span');
+      linkGroup.className = 'entry-links';
+      for (var k = 0; k < slots.length; k++) {
+        var slot = slots[k];
+        var url = (slot.textContent || '').trim();
+        if (!/^https?:\/\/\S+$/i.test(url)) continue;
+        var label = (slot.getAttribute('data-link-label') || 'Link').trim();
+        var a = document.createElement('a');
+        a.className = 'entry-link';
+        a.href = url;
+        a.textContent = '[' + label + ']';
+        linkGroup.appendChild(a);
+        slot.parentNode.removeChild(slot);
+      }
+      if (linkGroup.childNodes.length) title.appendChild(linkGroup);
+    }
+  }
+  linkify('.job', '.job-location', '.job-company');
+  linkify('.project', '.project-tech', '.project-title');
+})();
+</script>
+</body>
+</html>

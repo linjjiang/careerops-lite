@@ -1,0 +1,16 @@
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import {validateEvaluationRecord} from './evaluation-record.mjs';
+const [id,payloadPath,expectedVersion]=process.argv.slice(2);
+if(!id||!payloadPath||!expectedVersion)throw Error('Usage: node job-search-manager/save-evaluation.mjs <stable-job-id> <payload.json> <version-from-api/jobs>');
+const value=validateEvaluationRecord(JSON.parse(await fs.readFile(payloadPath,'utf8')));
+const settings=JSON.parse(await fs.readFile(new URL('../settings.json',import.meta.url),'utf8'));
+const base='http://127.0.0.1:'+(process.env.PORT||settings.port||4321);
+const page=await fetch(base);if(!page.ok)throw Error('Cannot connect to job manager.');
+const token=(await page.text()).match(/const token='([^']+)'/)?.[1];if(!token)throw Error('Missing local save token.');
+const result=await fetch(base+'/api/update',{method:'POST',headers:{Origin:base,'X-Job-Token':token,'Content-Type':'application/json'},body:JSON.stringify({id,version:expectedVersion,field:'evaluation',value})});
+const saved=await result.json();if(!result.ok)throw Error(saved.error||'Evaluation save failed.');
+const readback=await fetch(base+'/api/jobs');if(!readback.ok)throw Error('Saved, but readback failed.');
+const record=(await readback.json()).jobs.find(j=>j.id===id);
+for(const [key,expected]of Object.entries(value))assert.deepEqual(record?.careerOps?.[key],expected,'Readback mismatch: '+key);
+console.log(JSON.stringify({id,saved:true,verified:true,evaluationPath:value.evaluationPath}));

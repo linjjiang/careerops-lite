@@ -1,0 +1,23 @@
+{
+  "recommendation": null,
+  "suggestedOrder": null,
+  "evaluatedAt": "REPLACE_WITH_ACTUAL_EVALUATION_TIMESTAMP",
+  "evaluationPath": "REPLACE_WITH_SAVED_REPORT_PATH",
+  "evaluation": {
+    "businessPurpose": null,
+    "responsibilities": null,
+    "requirements": null,
+    "whyMe": null,
+    "whyThisJob": null,
+    "recommendationReason": null,
+    "sources": {
+      "businessPurpose": [],
+      "responsibilities": [],
+      "requirements": [],
+      "whyMe": [],
+      "whyThisJob": [],
+      "recommendationReason": []
+    },
+    "postedDate": {"date": null, "text": "Not published / Unverified", "kind": "unknown", "source": null, "verifiedAt": null}
+  }
+}

@@ -1,0 +1,3 @@
+# Optional PDF style settings. Candidate facts live in cv.md and modes/_profile.md.
+cv:
+  template: standard

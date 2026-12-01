@@ -1,0 +1,17 @@
+node_modules/
+**/node_modules/
+data/
+Application/
+log/
+career-ops/cv.md
+career-ops/modes/_profile.md
+career-ops/modes/_custom.md
+career-ops/config/profile.yml
+career-ops/cv/*.approved.json
+career-ops/output/
+career-ops/data/
+settings.json
+.env*
+*.bak
+*.pending
+.DS_Store
