@@ -1,55 +1,58 @@
 # CareerOps Lite
 
-A simple job-search dashboard with AI help for research, applications and outreach. Keep your jobs, notes, resume drafts and next steps in one local folder.
+**A local job application toolkit for use with AI assistants such as Claude Code or Codex.** A simple dashboard tracks progress; your assistant follows the included workflows for research, writing and application preparation.
+
+**Bring your own job links.** Lite does not search job boards or discover jobs on its own. Use LinkedIn, job alerts or a separate scheduled AI job search to find opportunities, then bring them here to evaluate, apply and track progress.
 
 Built with selected components from [Career-Ops](https://github.com/career-ops-hq/career-ops), by Santiago Fernández de Valderrama.
 
-## What you get
+## What problems does it solve?
 
-- **A clear job queue:** Pursue, Maybe and Skip, with your chosen priorities separate from AI suggestions.
-- **Help preparing applications:** company research, fit assessments and resume changes for you to approve.
-- **A place to pick up where you left off:** saved notes, outreach progress, a daily checklist and a next step for each role.
+1. **Which jobs are worth pursuing?** `evaluate` compares a role with your background, interests and constraints. A structured review covers the job's business purpose, posting date, responsibilities and methods, required and preferred qualifications, your strengths and gaps, personal fit, and a reasoned **Pursue / Maybe / Skip** recommendation. Assessments include company research and sources. You decide what to pursue.
 
-You choose priorities, approve edits, submit applications and send messages yourself.
+2. **How do I turn a job link into a prepared application?** Start with `evaluate <job link>`, then `apply <role>`. Your assistant discusses fit, proposes focused resume edits, prepares approved materials and application answers, and can fill the application form when browser tools and the site allow it. Otherwise, it provides answers and manual steps. **You review and submit.**
+
+3. **Who should I contact, and what should I say?** `outreach <person/company>` helps research contacts and draft relevant messages. Keep contact notes, drafts and confirmed progress in the dashboard's Outreach tab. **You send the messages.**
+
+4. **Where did I stop, and what should I do next?** The dashboard keeps job status, notes, priorities and each role's next step. The local checklist, `log/todo.md`, holds daily to-dos. `catch up` reads both plus saved role notes to help you resume; `log` records progress and updates the matching tasks.
 
 ## Quick start
 
-1. **Download and unzip** this repository using **Code → Download ZIP**. Install **Node.js 22 or newer** if needed.
+1. **Download and unzip** with **Code → Download ZIP**. Install **Node.js 22 or newer** if needed.
 2. **Start the dashboard.** Open a terminal in the extracted folder and run:
 
    ```sh
    npm start
    ```
 
-   Open **http://127.0.0.1:4321**. Keep the terminal running. No `npm install` is needed for the dashboard.
-3. **Set up your profile.** Open the same folder in an AI coding assistant that can read and edit local files and research the web. Provide your resume and say:
+   Open **http://127.0.0.1:4321** and keep the terminal running. No `npm install` is needed for the dashboard.
+3. **Open the same folder in your AI assistant.** It needs local file access and web research tools; browser tools enable form filling. Provide your resume and say:
 
    > Read AGENTS.md and help me set up CareerOps from my resume.
 
-The dashboard runs on its own. Research and writing use your chosen assistant and its account.
+The dashboard needs no AI API key. Type the prompts below in your assistant, which uses its own account and tools.
 
-## Everyday use
+## Everyday prompts
 
-Type these prompts in your AI assistant:
-
-| Prompt | What you get |
+| Prompt | Use it to… |
 |---|---|
-| `evaluate <job link>` | A checked posting, company research and a fit recommendation saved to the dashboard. |
-| `apply <role>` | A discussion of fit, proposed resume edits, then approved materials and application preparation. |
-| `outreach <person/company>` | Contact research and a message draft. |
-| `catch up` | A short recap and the next step to work on. |
-| `log I submitted <role> today` | Your confirmed submission recorded and checklist updated. |
-| `deep research <company>` | A saved company brief with sources. |
+| `evaluate <job link>` | Assess fit and save the recommendation. |
+| `evaluate` + several links or a report | Review jobs in bulk, remove duplicates and rank them by fit. |
+| `apply <role>` | Tailor approved materials and prepare or fill the application. |
+| `outreach <person/company>` | Research a contact and draft a message. |
+| `catch up` | Resume from your saved next step. |
+| `log I submitted <role> today` | Record the submission and update your checklist. |
+| `deep research <company>` | Get a sourced company brief. |
 
-Start with `evaluate <job link>`, choose which roles to pursue, then use `apply <role>`. Return with `catch up` next time. You can also paste a job-search report after `evaluate`.
+**Suggested routine:** find jobs through LinkedIn or a separate scheduled search → paste the links or report after `evaluate` → choose roles to pursue → use `apply` or `outreach` → return with `catch up`. Bulk evaluation saves recommendations; it does not apply to jobs automatically.
 
-For resume PDFs, settings and backup instructions, see the [setup guide](docs/setup.md).
+See the [setup guide](docs/setup.md) for resume PDFs, settings, backups and using an external checklist instead of the local one.
 
 ## How it differs from Career-Ops
 
 [Career-Ops](https://github.com/career-ops-hq/career-ops) is a broader toolkit with job-board scanning, scoring, application help and interview preparation.
 
-Lite keeps a smaller scope: a simple local dashboard, six everyday workflows and an optional resume PDF renderer. Its workflow emphasizes a user-controlled queue, research before resume edits, and saved next steps. It does not bundle the full upstream toolkit, scanner or update system.
+Lite focuses on applying to jobs you provide: a simple local dashboard, six workflows and optional resume PDFs. It does not bundle the upstream scanner, full platform or update system.
 
 ## Acknowledgments
 

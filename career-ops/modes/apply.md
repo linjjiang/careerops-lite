@@ -20,7 +20,7 @@ Obtain approval for the consolidated wording before editing/rendering. Never rep
 
 ## Render and prepare
 
-Read cv/preferences.md and README's PDF steps. Create an approved payload, validate it with tools/validate-resume.mjs, build HTML with the included template, then generate PDF with --max-pages=1 --strict-pages. No fonts are bundled. Check actual page count, inspect the PDF visually when tools are available, and verify contact details, links, all text and layout. Never claim a visual check without performing one.
+Read cv/preferences.md and the PDF steps in the package-root docs/setup.md. Create an approved payload, validate it with tools/validate-resume.mjs, build HTML with the included template, then generate PDF with --max-pages=1 --strict-pages. No fonts are bundled. Check actual page count, inspect the PDF visually when tools are available, and verify contact details, links, all text and layout. Never claim a visual check without performing one.
 
 If overflow occurs, report page count and concrete fit options; wait for approval before content cuts or layout changes. A failed render's draft PDF is not final. Never shrink fonts or ship two pages without an explicit preference change. Update the resume stage only after the internal artifact is complete.
 
